@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.dev.vars*
+.env*
+.wrangler/
+
+# Vista previa local (no se sube)
+_preview/

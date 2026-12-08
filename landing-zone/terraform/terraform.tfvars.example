@@ -1,0 +1,196 @@
+# =============================================================================
+# Landing zone de Cloudflare: el ÚNICO fichero que tienes que rellenar.
+#
+#   cp terraform.tfvars.example terraform.tfvars   (terraform.tfvars no se sube)
+#
+# Un fichero por cuenta y entorno: prod.tfvars, staging.tfvars... cada uno con
+# su propio estado (key distinta en backend.hcl).
+#
+# Aquí NO van secretos. El token que ejecuta Terraform va en CLOUDFLARE_API_TOKEN;
+# la URL del webhook, en TF_VAR_webhook_url; las claves del bucket del estado,
+# en AWS_ACCESS_KEY_ID y AWS_SECRET_ACCESS_KEY.
+#
+# Cada bloque dice: qué hace, qué página de landing-zone/ lo explica y su
+# equivalente en el panel. Lo que está comentado (#) queda apagado.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Básico
+# -----------------------------------------------------------------------------
+# ID de la cuenta: en el panel, Search (Cmd/Ctrl+K) › «Copy account ID».
+account_id = "<ACCOUNT_ID>"
+
+# Sufijo de los nombres (tokens, políticas, notificaciones): prod, staging...
+entorno = "prod"
+
+# -----------------------------------------------------------------------------
+# 01 · Cuenta (landing-zone/01-cuentas-y-organizacion.md)
+# Con gestionar = true, Terraform IMPORTA la cuenta de account_id (no crea otra)
+# y aplica nombre, 2FA obligatoria y correo de abusos.
+# Panel: Manage account › Members › 2FA Enforcement.
+# -----------------------------------------------------------------------------
+cuenta = {
+  gestionar    = false
+  nombre       = "acme-prod" # patrón <empresa>-<entorno>
+  exigir_2fa   = true
+  email_abusos = null # por ejemplo "seguridad@example.com"
+}
+
+# -----------------------------------------------------------------------------
+# 02 · Miembros (landing-zone/02-identidad-y-acceso.md)
+# correo => roles de TODA la cuenta, con el nombre exacto del panel.
+# Super Administrator: dos personas, no más (mejor en el panel, a mano).
+# Roles limitados a dominios o grupos de dominios: en el panel
+# (Manage account › Members › Invite › scope).
+# Panel: Manage account › Members › Invite.
+# -----------------------------------------------------------------------------
+miembros = {
+  # "finanzas@example.com" = ["Billing"]
+  # "auditoria@example.com" = ["Administrator Read Only"]
+}
+
+# -----------------------------------------------------------------------------
+# 04 · Zona y su línea base (landing-zone/04-linea-base-por-zona.md)
+# null = no gestionar ninguna zona.
+#   plan          free | pro | business | enterprise. Solo informa al código (el
+#                 Cloudflare Managed Ruleset necesita Pro o superior); el plan
+#                 se cambia en el panel, no aquí.
+#   id_existente  si la zona YA está en Cloudflare, su Zone ID (Overview de la
+#                 zona › API › Zone ID). Terraform la importa en vez de crearla.
+#   modo_ssl      "strict" = Full (strict). Pon "full" solo mientras instalas
+#                 un certificado válido en el origen (si no, error 526).
+#   tls_minimo    "1.2" (el valor por defecto de Cloudflare es 1.0).
+#   dnssec        true. Después copia el output dnssec_ds en tu registrador.
+# -----------------------------------------------------------------------------
+zona = {
+  nombre       = "example.com"
+  plan         = "free"
+  id_existente = null
+  modo_ssl     = "strict"
+  tls_minimo   = "1.2"
+  dnssec       = true
+}
+
+# -----------------------------------------------------------------------------
+# 04 · WAF (buenas-practicas/seguridad/)
+#   accion_managed  "log" la primera semana (solo Pro o superior); luego null
+#                   para que cada regla use su acción por defecto.
+#   reglas_personalizadas  en orden; "ref" no se cambia nunca. Límite por plan:
+#                   5 / 20 / 100 / 1000.
+#   rate_limit      una regla en el login. En Free: periodo y bloqueo de 10 s.
+# Panel: Security › Settings (managed rules) y Security › Security rules.
+# -----------------------------------------------------------------------------
+waf = {
+  accion_managed = "log"
+
+  reglas_personalizadas = [
+    # {
+    #   ref         = "bloquear-wp-admin"
+    #   descripcion = "No usamos WordPress"
+    #   expresion   = "(starts_with(http.request.uri.path, \"/wp-admin\"))"
+    #   accion      = "block"
+    # },
+  ]
+
+  rate_limit = {
+    ruta       = "/api/auth/login"
+    peticiones = 5
+    periodo    = 10
+    bloqueo    = 10
+  }
+}
+
+# -----------------------------------------------------------------------------
+# 02 · Tokens de cuenta para CI y scripts (landing-zone/02-identidad-y-acceso.md)
+# Uno por consumidor y uso. Nombre: <consumidor>-<ámbito>-<permiso>.
+#   ambito    "zona" (solo la zona de arriba) o "cuenta".
+#   permisos  nombres de API, como en
+#             https://developers.cloudflare.com/fundamentals/api/reference/permissions/
+#             (donde el panel dice "Edit", la API dice "Write").
+#   ips       rangos CIDR de salida de tu CI. Vacío = sin filtro (no recomendado).
+#   caduca    RFC 3339. Apunta la rotación en el calendario.
+# Panel: Manage account › Account API tokens › Create Token.
+# -----------------------------------------------------------------------------
+tokens = {
+  # "ci-github-zona-dns-edit" = {
+  #   ambito   = "zona"
+  #   permisos = ["DNS Write"]
+  #   ips      = ["<CIDR_DE_TU_CI>"]
+  #   caduca   = "2027-06-30T00:00:00Z"
+  # }
+  # "terraform-plan-lectura" = {
+  #   ambito   = "cuenta"
+  #   permisos = ["Account Settings Read"]
+  #   ips      = ["<CIDR_DE_TU_CI>"]
+  #   caduca   = "2027-06-30T00:00:00Z"
+  # }
+}
+
+# -----------------------------------------------------------------------------
+# 05 · Access (landing-zone/05-zero-trust.md)
+# Antes, en el panel y una sola vez: crear la organización de Zero Trust
+# (Free hasta 50 usuarios) y conectar tu IdP en
+# Zero Trust › Integrations › Identity providers.
+#   aplicaciones   nombre => hostname que se protege.
+#   token_servicio true crea un token de servicio para CI (política Service Auth).
+# Panel: Zero Trust › Access controls › Applications / Policies.
+# -----------------------------------------------------------------------------
+access = {
+  activar         = false
+  dominio_correo  = "example.com"
+  aplicaciones    = {
+    # "Panel interno" = "admin.example.com"
+  }
+  duracion_sesion = "8h"
+  token_servicio  = false
+}
+
+# -----------------------------------------------------------------------------
+# 03 · Logpush a R2 (landing-zone/03-auditoria-y-registros.md)
+# Coste: 25 GB/mes incluidos hacia R2, luego 0,03 $/GB, más el almacenamiento
+# de R2. Activa R2 en la cuenta antes (R2 object storage › Overview).
+#   jurisdiccion     "default" o "eu" si los registros deben quedarse en la UE.
+#   conjuntos_zona   firewall_events es el mínimo útil; http_requests es el más
+#                    voluminoso (y el más caro).
+#   caducidad_token  el token que escribe en el bucket; rótalo antes de que caduque.
+# Panel: página Logpush de la cuenta o de la zona › Create a Logpush job.
+# -----------------------------------------------------------------------------
+logpush = {
+  activar          = false
+  bucket           = "acme-logs-prod"
+  jurisdiccion     = "default"
+  retencion_dias   = 365
+  conjuntos_cuenta = ["audit_logs_v2"]
+  conjuntos_zona   = ["firewall_events"]
+  excluir_ataques  = true
+  caducidad_token  = "2027-12-31T00:00:00Z"
+}
+
+# -----------------------------------------------------------------------------
+# 03 · Notificaciones (landing-zone/03-auditoria-y-registros.md)
+# Siempre: ataque DDoS HTTP y certificados Universal SSL.
+#   presupuesto_usd     alerta de gasto por uso de la cuenta (solo pago por uso).
+#   logpush_enterprise  alerta de trabajo de Logpush desactivado (Enterprise).
+# El webhook (Slack, Teams...) va aparte: export TF_VAR_webhook_url=...
+# Panel: Observability › Alerts › Platform Notifications y › Destinations.
+# -----------------------------------------------------------------------------
+notificaciones = {
+  activar            = true
+  correos            = ["alertas@example.com"]
+  presupuesto_usd    = 50
+  logpush_enterprise = false
+}
+
+# -----------------------------------------------------------------------------
+# 06 · Workers (landing-zone/06-plataforma-desarrolladores.md)
+# Crea el token con el que CI ejecuta `wrangler deploy`. El código y los
+# secretos de cada Worker los gestiona Wrangler, no Terraform.
+#   secrets_store  true crea la tienda de secretos (una por cuenta; si ya
+#                  existe, impórtala).
+# -----------------------------------------------------------------------------
+workers = {
+  activar         = false
+  ips_ci          = [] # ["<CIDR_DE_TU_CI>"]
+  caducidad_token = "2027-06-30T00:00:00Z"
+  secrets_store   = false
+}

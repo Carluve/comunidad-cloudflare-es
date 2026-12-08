@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1258 550" width="1258" height="550" role="img" aria-label="Diagrama de la arquitectura 18: Analítica de eventos y logs" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>18. Analítica de eventos y logs</title>
+<defs>
+<marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#55555A"/></marker>
+<symbol id="i-analytics" viewBox="0 0 48 48"><g fill="currentColor"><path d="M23.25 39a14.245 14.245 0 0 1-3.75-27.99V7.912A17.25 17.25 0 1 0 40.087 28.5H36.99A14.3 14.3 0 0 1 23.25 39"/><path d="M24 4.5 22.5 6v18l1.5 1.5h18l1.5-1.5A19.52 19.52 0 0 0 24 4.5m1.5 18V7.567A16.53 16.53 0 0 1 40.432 22.5z"/></g></symbol>
+<symbol id="i-g-app-window" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" /> <path d="M14 4v4" /> <path d="M18 4v4" /> <path d="M2 8h20" /></g></symbol>
+<symbol id="i-g-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></g></symbol>
+<symbol id="i-logs" viewBox="0 0 48 48"><g fill="currentColor"><path d="M42 22.569h-6.082V18.06l-.435-1.054L23.535 4.97h-.005l-1.06-.44H7.53l-1.5 1.5v36l1.5 1.5h26.888l1.5-1.5v-4.461H42l1.5-1.5v-12zm-18.03-12.9 6.844 6.89H23.97zm8.948 30.861H9.03v-33h11.94v10.53l1.5 1.5h10.448v3.009H14.976l-1.5 1.5v12l1.5 1.5h17.942zm7.582-5.961H16.476v-9H40.5z"/><path d="M24.188 27.78h-3.203l-1.702 4.597h3.202zm6.75 0h-3.203l-1.702 4.597h3.202zm6.75 0h-3.203l-1.702 4.597h3.202z"/></g></symbol>
+<symbol id="i-pipelines" viewBox="0 0 64 64"><g fill="currentColor"><g fill="currentColor" clip-path="url(#clip0_1_19)"><path fill-rule="evenodd" d="M60 34H32v-4h28z" clip-rule="evenodd"/><path fill-rule="evenodd" d="m59.38 32-4.869-4.869 2.263-2.262L63.905 32l-7.131 7.131-2.263-2.262z" clip-rule="evenodd"/><path d="M13.212 17.863c-.927 2.433-1.63 5.573-1.975 9.137H7.22c.36-4.015 1.145-7.65 2.254-10.561.775-2.034 1.746-3.817 2.926-5.127S15.13 9 17 9h25c1.87 0 3.42 1.002 4.6 2.312s2.151 3.093 2.926 5.127C50.635 19.35 51.42 22.985 51.78 27h-4.017c-.346-3.564-1.048-6.704-1.975-9.137-.673-1.767-1.426-3.06-2.16-3.874C42.893 13.173 42.34 13 42 13H22.857c.634 1.015 1.189 2.179 1.669 3.439C26.08 20.519 27 26.022 27 32s-.92 11.48-2.474 15.561c-.48 1.26-1.035 2.424-1.67 3.439H42c.34 0 .893-.173 1.628-.989.734-.815 1.487-2.107 2.16-3.874.927-2.433 1.63-5.573 1.975-9.137h4.017c-.36 4.015-1.145 7.65-2.254 10.561-.775 2.034-1.746 3.817-2.926 5.127S43.87 55 42 55H17c-1.87 0-3.42-1.002-4.6-2.312s-2.151-3.093-2.926-5.127C8.365 44.65 7.58 41.015 7.22 37h4.017c.345 3.564 1.048 6.704 1.975 9.137.673 1.767 1.426 3.06 2.16 3.874.735.816 1.288.989 1.628.989s.893-.173 1.628-.989c.734-.815 1.487-2.107 2.16-3.874C22.128 42.617 23 37.62 23 32s-.871-10.617-2.212-14.137c-.673-1.767-1.426-3.06-2.16-3.874C17.893 13.173 17.34 13 17 13s-.893.173-1.628.989c-.734.815-1.487 2.107-2.16 3.874M0 32.25a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 0 0-4.5 0"/><path d="M7 32.25a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 0 0-4.5 0m7 0a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 0 0-4.5 0"/></g><defs><clipPath id="clip0_1_19"><path fill="#fff" d="M0 0h64v64H0z"/></clipPath></defs></g></symbol>
+<symbol id="i-r2-data-catalog" viewBox="0 0 40 40"><g fill="currentColor"><path fill-rule="evenodd" d="M30.289 6.423c-2.43-.813-5.958-1.362-9.977-1.362-4.018 0-7.545.549-9.976 1.362-1.228.41-2.033.842-2.48 1.195q-.14.111-.204.18c.052.171.196.395.562.67.524.394 1.372.783 2.563 1.119 2.368.666 5.731 1.023 9.536 1.023s7.167-.357 9.535-1.023c1.191-.336 2.04-.725 2.563-1.119.366-.275.51-.499.562-.67a2 2 0 0 0-.204-.18c-.447-.353-1.252-.784-2.48-1.195m-20.24 5.624c-.885-.25-1.71-.552-2.424-.922v4.393c0 .196.097.514.625.941.535.433 1.391.869 2.576 1.252 2.36.764 5.71 1.222 9.486 1.222 3.778 0 7.128-.458 9.487-1.222 1.185-.383 2.041-.82 2.576-1.252.528-.427.625-.745.625-.94v-4.394c-.715.37-1.539.673-2.424.922-2.7.76-6.336 1.124-10.264 1.124s-7.564-.364-10.263-1.124m25.576 3.471V7.622c0-2.829-6.856-5.122-15.313-5.122C11.857 2.5 5 4.793 5 7.622v24.756c0 2.829 6.856 5.122 15.313 5.122 8.456 0 15.312-2.293 15.312-5.122zM33 19.134c-.7.393-1.505.726-2.375 1.008-2.708.877-6.358 1.352-10.313 1.352-3.954 0-7.604-.475-10.312-1.352-.87-.282-1.676-.615-2.375-1.008v4.28c0 .196.097.514.625.942.535.432 1.391.868 2.576 1.252 2.36.763 5.71 1.221 9.486 1.221 3.778 0 7.128-.458 9.487-1.221 1.185-.384 2.041-.82 2.576-1.252.528-.428.625-.746.625-.941v-4.28Zm-23 8.904c-.87-.281-1.676-.615-2.375-1.007v5.143c.044.048.116.117.231.208.447.353 1.252.785 2.48 1.195 2.43.813 5.958 1.362 9.976 1.362s7.546-.549 9.977-1.362c1.228-.41 2.033-.842 2.48-1.195a2 2 0 0 0 .231-.208v-5.143c-.7.392-1.505.726-2.375 1.007-2.708.877-6.358 1.352-10.313 1.352-3.954 0-7.604-.475-10.312-1.352m23.06 4.06-.01.016zm-25.495 0 .01.016zm3.997-15.726c.725 0 1.313-.573 1.313-1.28s-.588-1.281-1.313-1.281c-.724 0-1.312.573-1.312 1.28s.588 1.281 1.313 1.281Zm1.313 6.83c0 .706-.588 1.28-1.313 1.28-.724 0-1.312-.574-1.312-1.28 0-.708.588-1.281 1.313-1.281.724 0 1.312.573 1.312 1.28Zm-1.313 9.176c.725 0 1.313-.573 1.313-1.28s-.588-1.28-1.313-1.28c-.724 0-1.312.572-1.312 1.28 0 .707.588 1.28 1.313 1.28Z" clip-rule="evenodd"/></g></symbol>
+<symbol id="i-r2-sql" viewBox="0 0 64 64"><g fill="currentColor"><path fill="currentColor" d="m12.737 37.513 4.91-4.91 4.91 4.91-4.91 4.91z"/><circle cx="31.717" cy="37.027" r="4.388" fill="currentColor"/><path fill="currentColor" d="m45.368 32.64 4.644 8.044h-9.29z"/><path fill="currentColor" d="M51.767 51.46H14.865A13.895 13.895 0 0 1 1 37.594 14.24 14.24 0 0 1 6.07 26.84a13.27 13.27 0 0 1 9.453-3.11 18.809 18.809 0 0 1 36.054 4.474 11.32 11.32 0 0 1 7.8 2.654 11.744 11.744 0 0 1-7.605 20.601zM14.645 27.6a9.3 9.3 0 0 0-6.066 2.224 10.3 10.3 0 0 0-3.678 7.77 9.98 9.98 0 0 0 9.935 9.965h36.93a7.753 7.753 0 0 0 7.742-7.744 7.92 7.92 0 0 0-2.66-5.988 8.1 8.1 0 0 0-3.193-1.548c-1.166-.273-2.435-.615-4.386-.127l-1.422-1.774a14.905 14.905 0 0 0-29.143-3.96l-.506 1.645-1.693-.299a11 11 0 0 0-1.86-.164"/></g></symbol>
+<symbol id="i-workers" viewBox="0 0 48 49"><g fill="currentColor"><path d="m18.63 37.418-9.645-12.9 9.592-12.533-1.852-2.527L5.917 23.595l-.015 1.808 10.86 14.542z"/><path d="M21.997 6.503h-3.712l13.387 18.3-13.072 17.7h3.735L35.4 24.81z"/><path d="M29.175 6.503h-3.758l13.598 18.082-13.598 17.918h3.765l12.908-17.01v-1.808z"/></g></symbol>
+</defs>
+<rect width="1258" height="550" fill="#FFFFFF"/>
+<text x="32" y="34" font-size="19" font-weight="700" fill="#1D1D1F">18. Analítica de eventos y logs</text>
+<rect x="262" y="58" width="734" height="242" rx="10" fill="#FFF8F1" stroke="#F6821F" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="276" y="79" font-size="11.5" font-weight="700" letter-spacing="1" fill="#C4600A">RED GLOBAL DE CLOUDFLARE</text>
+<path d="M242 129.0 C260.0 129.0 260.0 129.0 278 129.0" fill="none" stroke="#55555A" stroke-width="1.6" marker-end="url(#fl)"/>
+<path d="M488 129.0 C506.0 129.0 506.0 129.0 524 129.0" fill="none" stroke="#55555A" stroke-width="1.6" marker-end="url(#fl)"/>
+<path d="M734 129.0 C752.0 129.0 752.0 129.0 770 129.0" fill="none" stroke="#55555A" stroke-width="1.6" marker-end="url(#fl)"/>
+<path d="M1016 247.0 C998.0 247.0 998.0 247.0 980 247.0" fill="none" stroke="#55555A" stroke-width="1.6" marker-end="url(#fl)"/>
+<path d="M875.0 210 L875.0 166" fill="none" stroke="#55555A" stroke-width="1.6" marker-end="url(#fl)"/>
+<path d="M383.0 166 L383.0 210" fill="none" stroke="#55555A" stroke-width="1.6" marker-end="url(#fl)"/>
+<path d="M734 247.0 C752.0 247.0 752.0 129.0 770 129.0" fill="none" stroke="#55555A" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#fl)"/>
+<rect x="32" y="92" width="210" height="74" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.4"/>
+<use href="#i-g-app-window" x="44" y="113" width="32" height="32" color="#1D1D1F" style="color:#1D1D1F"/>
+<text x="86" y="123" font-size="14" font-weight="600" fill="#1D1D1F">Apps y servicios</text>
+<text x="86" y="141" font-size="11.5" fill="#5F6368">Eventos</text>
+<rect x="278" y="92" width="210" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-workers" x="290" y="113" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="332" y="123" font-size="14" font-weight="600" fill="#1D1D1F">Worker</text>
+<text x="332" y="141" font-size="11.5" fill="#5F6368">env.EVENTOS.send()</text>
+<rect x="524" y="92" width="210" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-pipelines" x="536" y="113" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="578" y="123" font-size="14" font-weight="600" fill="#1D1D1F">Pipelines</text>
+<text x="578" y="141" font-size="11.5" fill="#5F6368">Stream, SQL y sink</text>
+<rect x="770" y="92" width="210" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-r2-data-catalog" x="782" y="113" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="824" y="123" font-size="14" font-weight="600" fill="#1D1D1F">R2 Data Catalog</text>
+<text x="824" y="141" font-size="11.5" fill="#5F6368">Tablas Iceberg en R2</text>
+<rect x="278" y="210" width="210" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-analytics" x="290" y="231" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="332" y="241" font-size="14" font-weight="600" fill="#1D1D1F">Analytics Engine</text>
+<text x="332" y="259" font-size="11.5" fill="#5F6368">Paneles casi en tiempo</text>
+<text x="332" y="273" font-size="11.5" fill="#5F6368">real</text>
+<rect x="524" y="210" width="210" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-logs" x="536" y="231" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="578" y="241" font-size="14" font-weight="600" fill="#1D1D1F">Logpush</text>
+<text x="578" y="259" font-size="11.5" fill="#5F6368">Logs HTTP, firewall,</text>
+<text x="578" y="273" font-size="11.5" fill="#5F6368">Workers</text>
+<rect x="770" y="210" width="210" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-r2-sql" x="782" y="231" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="824" y="241" font-size="14" font-weight="600" fill="#1D1D1F">R2 SQL</text>
+<text x="824" y="259" font-size="11.5" fill="#5F6368">Consultas por GB escaneado</text>
+<rect x="1016" y="210" width="210" height="74" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.4"/>
+<use href="#i-g-users" x="1028" y="231" width="32" height="32" color="#1D1D1F" style="color:#1D1D1F"/>
+<text x="1070" y="241" font-size="14" font-weight="600" fill="#1D1D1F">Analistas</text>
+<text x="1070" y="259" font-size="11.5" fill="#5F6368">R2 SQL o motor Iceberg</text>
+<circle cx="260.0" cy="129.0" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="260.0" y="133.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="506.0" cy="129.0" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="506.0" y="133.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="752.0" cy="129.0" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="752.0" y="133.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="998.0" cy="247.0" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="998.0" y="251.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="875.0" cy="188.0" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="875.0" y="192.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="383.0" cy="188.0" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="383.0" y="192.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="752.0" cy="188.0" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="752.0" y="192.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<line x1="32" y1="334" x2="1226" y2="334" stroke="#E5E5E5"/>
+<circle cx="43" cy="353" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="43" y="357.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="64" y="358" font-size="13" fill="#1D1D1F">Apps y servicios envían eventos al Worker (o por HTTP directo a Pipelines).</text>
+<circle cx="43" cy="379" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="43" y="383.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="64" y="384" font-size="13" fill="#1D1D1F">El Worker los manda a la stream de Pipelines; la entrada no se cobra.</text>
+<circle cx="43" cy="405" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="43" y="409.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="64" y="410" font-size="13" fill="#1D1D1F">Pipelines transforma con SQL y escribe Parquet en tablas Iceberg de R2 Data Catalog.</text>
+<circle cx="43" cy="431" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="43" y="435.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="64" y="436" font-size="13" fill="#1D1D1F">Se consulta con R2 SQL o con cualquier motor compatible con Iceberg.</text>
+<circle cx="43" cy="457" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="43" y="461.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="64" y="462" font-size="13" fill="#1D1D1F">Para paneles casi en tiempo real, el Worker escribe en Workers Analytics Engine.</text>
+<circle cx="43" cy="483" r="11" fill="#F6821F" stroke="#FFFFFF" stroke-width="2"/><text x="43" y="487.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="64" y="488" font-size="13" fill="#1D1D1F">Logpush guarda en R2 los logs HTTP, de firewall y de Workers.</text>
+<line x1="32" y1="510" x2="58" y2="510" stroke="#55555A" stroke-width="1.6"/><text x="64" y="514" font-size="11" fill="#5F6368">síncrono</text><line x1="132" y1="510" x2="158" y2="510" stroke="#55555A" stroke-width="1.6" stroke-dasharray="5 4"/><text x="164" y="514" font-size="11" fill="#5F6368">asíncrono o por evento</text><text x="1226" y="514" font-size="10" fill="#5F6368" text-anchor="end">Iconos de producto © Cloudflare, Inc. (cloudflare-docs, CC BY 4.0) · Lucide (ISC)</text>
+</svg>

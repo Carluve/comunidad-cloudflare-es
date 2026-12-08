@@ -1,0 +1,14 @@
+# Copia a backend.hcl (está en .gitignore) y rellena.
+# Credenciales del bucket: token de R2 con permiso Object Read & Write
+# limitado a este bucket, en las variables de entorno
+# AWS_ACCESS_KEY_ID y AWS_SECRET_ACCESS_KEY (nunca en este fichero).
+bucket                      = "terraform-estado"
+key                         = "landing-zone/prod/terraform.tfstate"
+region                      = "auto"
+endpoints                   = { s3 = "https://<ACCOUNT_ID>.r2.cloudflarestorage.com" }
+use_path_style              = true
+skip_credentials_validation = true
+skip_metadata_api_check     = true
+skip_region_validation      = true
+skip_requesting_account_id  = true
+skip_s3_checksum            = true
