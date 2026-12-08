@@ -4,6 +4,8 @@
 
 # NN. Nombre de la arquitectura
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <!-- un icono por producto, de img/iconos/naranja/ -->
+
 > **En una frase:** qué problema resuelve y para quién.
 
 ![Diagrama de la arquitectura NN: nombre. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

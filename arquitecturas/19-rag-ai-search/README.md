@@ -2,6 +2,8 @@
 
 # 19. Asistente sobre tus documentos con AI Search
 
+<img src="../../img/iconos/naranja/ai-search.svg" width="24" height="24" alt="AI Search" title="AI Search"> <img src="../../img/iconos/naranja/workers-ai.svg" width="24" height="24" alt="Workers AI" title="Workers AI"> <img src="../../img/iconos/naranja/ai-gateway.svg" width="24" height="24" alt="AI Gateway" title="AI Gateway">
+
 > **En una frase:** Un buscador y asistente que responde con tus propios documentos (ayuda, contratos, base de conocimiento) y cita las fuentes, sin montar tú los embeddings, el índice vectorial ni la indexación.
 
 ![Diagrama de la arquitectura 19: Asistente sobre tus documentos con AI Search. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

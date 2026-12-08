@@ -2,6 +2,8 @@
 
 # 09. WordPress con APO
 
+<img src="../../img/iconos/naranja/automatic-platform-optimization.svg" width="24" height="24" alt="APO" title="APO"> <img src="../../img/iconos/naranja/waf.svg" width="24" height="24" alt="WAF" title="WAF"> <img src="../../img/iconos/naranja/access.svg" width="24" height="24" alt="Access" title="Access">
+
 > **En una frase:** Tu WordPress de siempre, en tu hosting de siempre, con Cloudflare delante sirviendo el HTML desde la caché y frenando ataques antes de que lleguen al servidor.
 
 ![Diagrama de la arquitectura 09: WordPress con APO. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

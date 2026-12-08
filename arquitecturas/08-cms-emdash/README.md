@@ -2,6 +2,8 @@
 
 # 08. Gestor de contenidos con EmDash
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/d1.svg" width="24" height="24" alt="D1" title="D1"> <img src="../../img/iconos/naranja/r2.svg" width="24" height="24" alt="R2" title="R2"> <img src="../../img/iconos/naranja/images.svg" width="24" height="24" alt="Images" title="Images">
+
 > **En una frase:** Un CMS completo (panel, editor, medios y publicación programada) que corre entero en Cloudflare, sin servidor ni PHP que mantener.
 
 ![Diagrama de la arquitectura 08: Gestor de contenidos con EmDash. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

@@ -2,6 +2,8 @@
 
 # 11. Webhooks y colas
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/queues.svg" width="24" height="24" alt="Queues" title="Queues"> <img src="../../img/iconos/naranja/d1.svg" width="24" height="24" alt="D1" title="D1">
+
 > **En una frase:** Recibir webhooks de terceros (pagos, Git, mensajería) sin perder ninguno: el Worker verifica la firma, encola y responde en milisegundos; otro Worker procesa con reintentos.
 
 ![Diagrama de la arquitectura 11: Webhooks y colas. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

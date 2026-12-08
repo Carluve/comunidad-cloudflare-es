@@ -2,6 +2,8 @@
 
 # 06. API pública con API Shield y rate limiting
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/waf.svg" width="24" height="24" alt="WAF" title="WAF"> <img src="../../img/iconos/naranja/api-shield.svg" width="24" height="24" alt="API Shield" title="API Shield">
+
 > **En una frase:** Una API para terceros (apps, socios, clientes con clave) protegida por capas antes de llegar a tu código.
 
 ![Diagrama de la arquitectura 06: API pública con API Shield y rate limiting. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

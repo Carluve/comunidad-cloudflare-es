@@ -2,6 +2,8 @@
 
 # 16. Backend de app móvil
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/d1.svg" width="24" height="24" alt="D1" title="D1"> <img src="../../img/iconos/naranja/kv.svg" width="24" height="24" alt="KV" title="KV"> <img src="../../img/iconos/naranja/r2.svg" width="24" height="24" alt="R2" title="R2"> <img src="../../img/iconos/naranja/queues.svg" width="24" height="24" alt="Queues" title="Queues">
+
 > **En una frase:** La API, los datos, las fotos y la configuración remota de una app iOS o Android, cerca del usuario y sin servidores que escalar en un pico.
 
 ![Diagrama de la arquitectura 16: Backend de app móvil. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

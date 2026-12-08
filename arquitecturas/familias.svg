@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 954 512" width="954" height="512" role="img" aria-label="¿Qué vas a construir? Las siete familias de arquitecturas" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>¿Qué vas a construir? Familias de arquitecturas</title>
+<defs>
+<marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#55555A"/></marker>
+<symbol id="i-access" viewBox="0 0 16 16"><g fill="currentColor"><path d="M9.2 2.698a5.3 5.3 0 0 0-5.04 3.657l-.035.11H5.1l.022-.052a4.375 4.375 0 1 1 .308 3.835l-.05-.088H4.358l.06.123q.138.297.317.575A5.303 5.303 0 1 0 9.2 2.698"/><path d="M9.448 7.272 7.59 5.415l-.617.617 1.08 1.083H0l.52.872h8.63zm-.013 3.941-.618-.618 1.08-1.082H1.425l-.518-.875h10.088l.298.717z"/></g></symbol>
+<symbol id="i-cache" viewBox="0 0 48 48"><g fill="currentColor"><path d="M37.125 22.227a1.569 1.569 0 1 0 0-3.138 1.569 1.569 0 0 0 0 3.138"/><path fill-rule="evenodd" d="M11.59 6.55 12.75 6h22.5l1.16.55 6.75 8.25.34.95v.419l.006.005v9.64l-1.5 1.5H6l-1.5-1.5V15.75l.34-.95zM7.5 17.674v6.64h33.006V18.75H40.5v-1.076zm31.682-3H8.818L13.461 9h21.078l4.643 5.675Z" clip-rule="evenodd"/><path d="M37.125 36.907a1.569 1.569 0 1 0 0-3.138 1.569 1.569 0 0 0 0 3.139Z"/><path fill-rule="evenodd" d="m6 29.355-1.5 1.5v9.639l1.5 1.5h36.006l1.5-1.5v-9.639l-1.5-1.5zm1.5 9.639v-6.639h33.006v6.639z" clip-rule="evenodd"/></g></symbol>
+<symbol id="i-cloudflare-for-platforms" viewBox="0 0 192 192"><g fill="currentColor"><path d="M36.2 51.3 33 54.6v77l3.3 3.2 3.3 3.2h32.1l1.7 4.4q3.15 8.1 11.1 11.7c3.6 1.7 7.1 1.9 35.1 1.9 34.8 0 37.4-.4 43.8-6.6 5.4-5.3 7-9 7.1-16.4 0-5.4-.5-7.3-2.8-11.3-3.2-5.4-8.5-9.3-15-11-3.5-.9-5.2-2.2-8.1-6L141 100V54.4l-3.3-3.2-3.3-3.2h-95zM129 67.5V75H45V60h84zm0 22.3v3.7h-8.2c-7.1 0-9.1.4-14 2.8-6.6 3.3-13 9.9-15.3 16.2-1.5 3.7-2.2 4.4-5.2 5-2 .3-5.3 2.3-7.8 4.6l-4.2 3.9H45V86h84zm1.1 17.5c3.6 1.9 5 3.5 7.4 8.6l3 6.2 4.1-.4c8.1-.8 14.4 4.3 14.4 11.5 0 3.2-.7 4.7-3.4 7.4l-3.4 3.4h-31.8c-31.2 0-31.8 0-34.1-2.2-3.2-3-3.1-8.1.3-11.5 2.4-2.3 3.1-2.5 8.4-2l5.8.6.4-5.8c.5-7.2 4.1-13.1 9.5-16s13.7-2.8 19.4.2"/><path d="M52.6 64.6c-.9.8-1.6 2.2-1.6 2.9 0 1.8 2.7 4.5 4.5 4.5s4.5-2.7 4.5-4.5-2.7-4.5-4.5-4.5c-.7 0-2.1.7-2.9 1.6m15 0c-.9.8-1.6 2.2-1.6 2.9s.7 2.1 1.6 2.9c.8.9 2.2 1.6 2.9 1.6s2.1-.7 2.9-1.6c.9-.8 1.6-2.2 1.6-2.9s-.7-2.1-1.6-2.9c-.8-.9-2.2-1.6-2.9-1.6s-2.1.7-2.9 1.6m15 0c-.9.8-1.6 2.2-1.6 2.9s.7 2.1 1.6 2.9c.8.9 2.2 1.6 2.9 1.6s2.1-.7 2.9-1.6c.9-.8 1.6-2.2 1.6-2.9s-.7-2.1-1.6-2.9c-.8-.9-2.2-1.6-2.9-1.6s-2.1.7-2.9 1.6"/></g></symbol>
+<symbol id="i-durable-objects" viewBox="0 0 64 64"><g fill="currentColor"><path fill="currentColor" fill-rule="evenodd" d="M32.214 6h-.202a26 26 0 1 0 .327 52q.266 0 .527-.014A26 26 0 0 0 58.012 32 26 26 0 0 0 32.865 6.014a10 10 0 0 0-.65-.013m-9.503 6.063A22 22 0 0 0 10.104 30h7.804q.068-1.79.252-3.51l3.998.24A46 46 0 0 0 21.91 30H30V10.519c-1.784.81-3.475 2.582-4.9 5.41q-.139.278-.274.567l-3.873-1.145q.276-.627.575-1.221c.363-.72.757-1.412 1.182-2.067M30 34h-8.09c.226 5.584 1.392 10.5 3.19 14.071 1.425 2.829 3.116 4.6 4.9 5.41zm-7.29 17.937a22 22 0 0 1-1.182-2.067c-2.131-4.233-3.393-9.795-3.62-15.87h-7.806A22 22 0 0 0 22.71 51.937m19.554-.472A22 22 0 0 0 53.921 34h-7.15a51 51 0 0 1-.26 3.589l-3.998-.24q.185-1.627.255-3.349H34v19.742c2.032-.641 3.973-2.486 5.577-5.671q.129-.255.252-.517l3.874 1.145q-.267.6-.553 1.171a23 23 0 0 1-.885 1.595M42.768 30H34V10.258c2.032.641 3.973 2.486 5.577 5.671 1.799 3.572 2.965 8.487 3.191 14.071m4.003 0c-.227-6.075-1.49-11.637-3.621-15.87a22 22 0 0 0-.885-1.595A22 22 0 0 1 53.921 30z" clip-rule="evenodd"/></g></symbol>
+<symbol id="i-g-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /> <circle cx="12" cy="7" r="4" /></g></symbol>
+<symbol id="i-r2" viewBox="0 0 40 40"><g fill="currentColor"><path fill-rule="evenodd" d="M30.289 6.423c-2.43-.813-5.958-1.362-9.977-1.362-4.018 0-7.545.549-9.976 1.362-1.228.41-2.033.842-2.48 1.195q-.14.111-.204.18c.052.171.196.395.562.67.524.394 1.372.783 2.563 1.119 2.368.666 5.731 1.023 9.536 1.023s7.167-.357 9.535-1.023c1.191-.336 2.04-.725 2.563-1.119.366-.275.51-.499.562-.67a2 2 0 0 0-.204-.18c-.447-.353-1.252-.784-2.48-1.195m-20.24 5.624c-.885-.25-1.71-.552-2.424-.922v4.393c0 .196.097.514.625.941.535.433 1.391.869 2.576 1.252 2.36.764 5.71 1.222 9.486 1.222 3.778 0 7.128-.458 9.487-1.222 1.185-.383 2.041-.82 2.576-1.252.528-.427.625-.745.625-.94v-4.394c-.715.37-1.539.673-2.424.922-2.7.76-6.336 1.124-10.264 1.124s-7.564-.364-10.263-1.124m25.576 3.471V7.622c0-2.829-6.856-5.122-15.313-5.122C11.857 2.5 5 4.793 5 7.622v24.756c0 2.829 6.856 5.122 15.313 5.122 8.456 0 15.312-2.293 15.312-5.122zM33 19.134c-.7.393-1.505.726-2.375 1.008-2.708.877-6.358 1.352-10.313 1.352-3.954 0-7.604-.475-10.312-1.352-.87-.282-1.676-.615-2.375-1.008v4.28c0 .196.097.514.625.942.535.432 1.391.868 2.576 1.252 2.36.763 5.71 1.221 9.486 1.221 3.778 0 7.128-.458 9.487-1.221 1.185-.384 2.041-.82 2.576-1.252.528-.428.625-.746.625-.941v-4.28Zm-23 8.904c-.87-.281-1.676-.615-2.375-1.007v5.143c.044.048.116.117.231.208.447.353 1.252.785 2.48 1.195 2.43.813 5.958 1.362 9.976 1.362s7.546-.549 9.977-1.362c1.228-.41 2.033-.842 2.48-1.195a2 2 0 0 0 .231-.208v-5.143c-.7.392-1.505.726-2.375 1.007-2.708.877-6.358 1.352-10.313 1.352-3.954 0-7.604-.475-10.312-1.352m23.06 4.06-.01.016zm-25.495 0 .01.016zm3.997-15.726c.725 0 1.313-.573 1.313-1.28s-.588-1.281-1.313-1.281c-.724 0-1.312.573-1.312 1.28s.588 1.281 1.313 1.281Zm1.313 6.83c0 .706-.588 1.28-1.313 1.28-.724 0-1.312-.574-1.312-1.28 0-.708.588-1.281 1.313-1.281.724 0 1.312.573 1.312 1.28Zm-1.313 9.176c.725 0 1.313-.573 1.313-1.28s-.588-1.28-1.313-1.28c-.724 0-1.312.572-1.312 1.28 0 .707.588 1.28 1.313 1.28Z" clip-rule="evenodd"/></g></symbol>
+<symbol id="i-workers" viewBox="0 0 48 49"><g fill="currentColor"><path d="m18.63 37.418-9.645-12.9 9.592-12.533-1.852-2.527L5.917 23.595l-.015 1.808 10.86 14.542z"/><path d="M21.997 6.503h-3.712l13.387 18.3-13.072 17.7h3.735L35.4 24.81z"/><path d="M29.175 6.503h-3.758l13.598 18.082-13.598 17.918h3.765l12.908-17.01v-1.808z"/></g></symbol>
+<symbol id="i-workers-ai" viewBox="0 0 20 20"><g fill="currentColor"><path d="M10.72 1.5H9.265v3.198l1.455.004zM7.36 3.347l1.516 1.517-1.032 1.025-1.513-1.513 1.03-1.029ZM4.485 6.28h3.202l-.005 1.455H4.485zm1.848 3.36 1.515-1.516 1.026 1.032-1.512 1.512-1.03-1.029Zm2.932 2.875V9.313l1.455.005v3.197zm3.36-1.845-1.517-1.517 1.032-1.026 1.514 1.514zM15.5 7.735h-3.202l.005-1.455H15.5zm-1.847-3.359-1.516 1.516-1.025-1.032 1.513-1.513 1.028 1.03ZM2 1.829v.82h-.822v1.315H2v.821h1.314v-.82h.821V2.65h-.821v-.821zm0 12.842v-1.5H.5v-1.314H2v-1.499h1.314v1.499h1.5v1.314h-1.5v1.5z"/></g></symbol>
+</defs>
+<rect width="954" height="512" fill="#FFFFFF"/>
+<text x="32" y="34" font-size="19" font-weight="700" fill="#1D1D1F">¿Qué vas a construir?</text>
+<rect x="266" y="58" width="656" height="400" rx="10" fill="#FFF8F1" stroke="#F6821F" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="280" y="79" font-size="11.5" font-weight="700" letter-spacing="1" fill="#C4600A">22 ARQUITECTURAS EN SIETE FAMILIAS</text>
+<rect x="32" y="240.0" width="200" height="74" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.4"/>
+<use href="#i-g-user" x="44" y="261.0" width="32" height="32" color="#1D1D1F" style="color:#1D1D1F"/>
+<text x="86" y="271.0" font-size="14" font-weight="600" fill="#1D1D1F">Tu producto</text>
+<text x="86" y="289.0" font-size="11.5" fill="#5F6368">Elige la familia</text>
+<path d="M232 277.0 L266 277.0" fill="none" stroke="#55555A" stroke-width="1.6" marker-end="url(#fl)"/>
+<rect x="282" y="92" width="300" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-cache" x="294" y="113" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="336" y="119" font-size="14" font-weight="600" fill="#1D1D1F">Web y contenidos</text>
+<text x="336" y="137" font-size="12" font-weight="600" fill="#C4600A">01 · 08 · 09 · 10</text>
+<text x="336" y="153" font-size="11.5" fill="#5F6368">Web estática, EmDash, WordPress, tienda</text>
+<rect x="282" y="184" width="300" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-workers" x="294" y="205" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="336" y="211" font-size="14" font-weight="600" fill="#1D1D1F">APIs y backend</text>
+<text x="336" y="229" font-size="12" font-weight="600" fill="#C4600A">02 · 06 · 11 · 12 · 22</text>
+<text x="336" y="245" font-size="11.5" fill="#5F6368">API, API pública, webhooks, cron, gateway</text>
+<rect x="282" y="276" width="300" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-cloudflare-for-platforms" x="294" y="297" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="336" y="303" font-size="14" font-weight="600" fill="#1D1D1F">SaaS</text>
+<text x="336" y="321" font-size="12" font-weight="600" fill="#C4600A">13 · 14 · 15 · 16</text>
+<text x="336" y="337" font-size="11.5" fill="#5F6368">Multiinquilino, dominios, plataformas, móvil</text>
+<rect x="282" y="368" width="300" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-r2" x="294" y="389" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="336" y="395" font-size="14" font-weight="600" fill="#1D1D1F">Datos y almacenamiento</text>
+<text x="336" y="413" font-size="12" font-weight="600" fill="#C4600A">05 · 17 · 18</text>
+<text x="336" y="429" font-size="11.5" fill="#5F6368">Subidas, imágenes y vídeo, analítica</text>
+<rect x="606" y="92" width="300" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-durable-objects" x="618" y="113" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="660" y="119" font-size="14" font-weight="600" fill="#1D1D1F">Tiempo real</text>
+<text x="660" y="137" font-size="12" font-weight="600" fill="#C4600A">03</text>
+<text x="660" y="153" font-size="11.5" fill="#5F6368">Chat y colaboración</text>
+<rect x="606" y="184" width="300" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-workers-ai" x="618" y="205" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="660" y="211" font-size="14" font-weight="600" fill="#1D1D1F">IA</text>
+<text x="660" y="229" font-size="12" font-weight="600" fill="#C4600A">04 · 19 · 20</text>
+<text x="660" y="245" font-size="11.5" fill="#5F6368">Agentes, RAG, inferencia</text>
+<rect x="606" y="276" width="300" height="74" rx="6" fill="#FFFFFF" stroke="#F6821F" stroke-width="1.4"/>
+<use href="#i-access" x="618" y="297" width="32" height="32" color="#F6821F" style="color:#F6821F"/>
+<text x="660" y="303" font-size="14" font-weight="600" fill="#1D1D1F">Seguridad y acceso</text>
+<text x="660" y="321" font-size="12" font-weight="600" fill="#C4600A">07 · 21</text>
+<text x="660" y="337" font-size="11.5" fill="#5F6368">Panel interno, application security</text>
+<text x="922" y="494" font-size="10" fill="#5F6368" text-anchor="end">Iconos de producto © Cloudflare, Inc. (cloudflare-docs, CC BY 4.0) · Lucide (ISC)</text>
+</svg>

@@ -503,6 +503,63 @@ def diagrama(nn):
     return "\n".join(s) + "\n"
 
 
+# ---------- mapa de familias (arquitecturas/familias.svg) ----------
+FAMILIAS = [
+    ("Web y contenidos", "web-y-contenidos", "cache", "01 · 08 · 09 · 10", "Web estática, EmDash, WordPress, tienda"),
+    ("APIs y backend", "apis-y-backend", "workers", "02 · 06 · 11 · 12 · 22", "API, API pública, webhooks, cron, gateway"),
+    ("SaaS", "saas", "cloudflare-for-platforms", "13 · 14 · 15 · 16", "Multiinquilino, dominios, plataformas, móvil"),
+    ("Datos y almacenamiento", "datos-y-almacenamiento", "r2", "05 · 17 · 18", "Subidas, imágenes y vídeo, analítica"),
+    ("Tiempo real", "tiempo-real", "durable-objects", "03", "Chat y colaboración"),
+    ("IA", "ia", "workers-ai", "04 · 19 · 20", "Agentes, RAG, inferencia"),
+    ("Seguridad y acceso", "seguridad-y-acceso", "access", "07 · 21", "Panel interno, application security"),
+]
+
+
+def mapa_familias():
+    fw, fh, gx, gy = 300, 74, 24, 18
+    ux, x1 = PX, PX + 250
+    x2 = x1 + fw + gx
+    top = 92
+    filas = 4
+    W = x2 + fw + PX + 16
+    alto = top + filas * (fh + gy) - gy
+    H = alto + 70
+    uy = top + (alto - top) / 2 - fh / 2 + 10
+    iconos = sorted({f[2] for f in FAMILIAS} | {"g:user"})
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
+         f'role="img" aria-label="¿Qué vas a construir? Las siete familias de arquitecturas" font-family="{FUENTE}">',
+         "<title>¿Qué vas a construir? Familias de arquitecturas</title>", "<defs>",
+         f'<marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="{LINEA}"/></marker>']
+    for ic in iconos:
+        vb, cuerpo, gen = simbolo(ic)
+        g = (f'<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{cuerpo}</g>'
+             if gen else f'<g fill="currentColor">{cuerpo}</g>')
+        s.append(f'<symbol id="{sid(ic)}" viewBox="{vb}">{g}</symbol>')
+    s.append("</defs>")
+    s.append(f'<rect width="{W}" height="{H}" fill="#FFFFFF"/>')
+    s.append(f'<text x="{PX}" y="34" font-size="19" font-weight="700" fill="{TINTA}">¿Qué vas a construir?</text>')
+    cx0, cy0 = x1 - 16, top - 34
+    s.append(f'<rect x="{cx0}" y="{cy0}" width="{x2 + fw + 16 - cx0}" height="{alto + 16 - cy0}" rx="10" fill="{TINTE}" stroke="{NARANJA}" stroke-width="1.5" stroke-dasharray="7 5"/>')
+    s.append(f'<text x="{cx0 + 14}" y="{cy0 + 21}" font-size="11.5" font-weight="700" letter-spacing="1" fill="{NARANJA2}">22 ARQUITECTURAS EN SIETE FAMILIAS</text>')
+    uw = 200
+    s.append(f'<rect x="{ux}" y="{uy}" width="{uw}" height="{fh}" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.4"/>')
+    s.append(f'<use href="#{sid("g:user")}" x="{ux + 12}" y="{uy + 21}" width="32" height="32" color="{TINTA}" style="color:{TINTA}"/>')
+    s.append(f'<text x="{ux + 54}" y="{uy + 31}" font-size="14" font-weight="600" fill="{TINTA}">Tu producto</text>')
+    s.append(f'<text x="{ux + 54}" y="{uy + 49}" font-size="11.5" fill="{GRIS}">Elige la familia</text>')
+    s.append(f'<path d="M{ux + uw} {uy + fh / 2} L{cx0} {uy + fh / 2}" fill="none" stroke="{LINEA}" stroke-width="1.6" marker-end="url(#fl)"/>')
+    for i, (nombre, _, ic, nums, desc) in enumerate(FAMILIAS):
+        col, fila = (0, i) if i < filas else (1, i - filas)
+        x, y = (x1 if col == 0 else x2), top + fila * (fh + gy)
+        s.append(f'<rect x="{x}" y="{y}" width="{fw}" height="{fh}" rx="6" fill="#FFFFFF" stroke="{NARANJA}" stroke-width="1.4"/>')
+        s.append(f'<use href="#{sid(ic)}" x="{x + 12}" y="{y + 21}" width="32" height="32" color="{NARANJA}" style="color:{NARANJA}"/>')
+        s.append(f'<text x="{x + 54}" y="{y + 27}" font-size="14" font-weight="600" fill="{TINTA}">{e(nombre)}</text>')
+        s.append(f'<text x="{x + 54}" y="{y + 45}" font-size="12" font-weight="600" fill="{NARANJA2}">{e(nums)}</text>')
+        s.append(f'<text x="{x + 54}" y="{y + 61}" font-size="11.5" fill="{GRIS}">{e(desc)}</text>')
+    s.append(f'<text x="{W - PX}" y="{H - 18}" font-size="10" fill="{GRIS}" text-anchor="end">Iconos de producto © Cloudflare, Inc. (cloudflare-docs, CC BY 4.0) · Lucide (ISC)</text>')
+    s.append("</svg>")
+    return "\n".join(s) + "\n"
+
+
 def _insignia(x, y, n):
     fondo = "#B3261E" if n == "✕" else NARANJA
     return (f'<circle cx="{x}" cy="{y}" r="11" fill="{fondo}" stroke="#FFFFFF" stroke-width="2"/>'
@@ -549,6 +606,15 @@ def main():
         else:
             f.write_text(nuevo)
             print(f"{nn}: escrito {f.relative_to(R)}")
+    f = R / "arquitecturas" / "familias.svg"
+    nuevo = mapa_familias()
+    if not (f.exists() and f.read_text() == nuevo):
+        if check:
+            print("familias.svg no está al día")
+            mal += 1
+        else:
+            f.write_text(nuevo)
+            print("escrito arquitecturas/familias.svg")
     sys.exit(1 if mal else 0)
 
 

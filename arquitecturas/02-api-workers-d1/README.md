@@ -2,6 +2,8 @@
 
 # 02. API con Workers y D1
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/d1.svg" width="24" height="24" alt="D1" title="D1">
+
 > **En una frase:** Una API con base de datos SQL sin servidores que mantener: el Worker tiene la lógica y D1 guarda los datos.
 
 ![Diagrama de la arquitectura 02: API con Workers y D1. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

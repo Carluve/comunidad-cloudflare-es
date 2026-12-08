@@ -2,6 +2,8 @@
 
 # 20. Inferencia con Workers AI y AI Gateway
 
+<img src="../../img/iconos/naranja/ai-gateway.svg" width="24" height="24" alt="AI Gateway" title="AI Gateway"> <img src="../../img/iconos/naranja/workers-ai.svg" width="24" height="24" alt="Workers AI" title="Workers AI">
+
 > **En una frase:** Una sola puerta para todos los modelos de tu producto, de Workers AI o de otros proveedores, con caché, límites de gasto, reintentos con modelo de respaldo, registros y filtros de seguridad, sin cambiar el código cada vez que cambias de modelo.
 
 ![Diagrama de la arquitectura 20: Inferencia con Workers AI y AI Gateway. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

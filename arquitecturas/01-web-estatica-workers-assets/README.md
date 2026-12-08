@@ -2,6 +2,8 @@
 
 # 01. Web estática con Workers Static Assets
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/cache.svg" width="24" height="24" alt="Static Assets" title="Static Assets">
+
 > **En una frase:** Una web de ficheros (HTML, CSS, imágenes) servida desde la red de Cloudflare, con un Worker solo para las rutas que necesitan código.
 
 ![Diagrama de la arquitectura 01: Web estática con Workers Static Assets. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

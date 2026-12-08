@@ -2,6 +2,8 @@
 
 # 04. Agente de IA con Agents SDK
 
+<img src="../../img/iconos/naranja/agents.svg" width="24" height="24" alt="Agents" title="Agents"> <img src="../../img/iconos/naranja/durable-objects.svg" width="24" height="24" alt="Durable Objects" title="Durable Objects"> <img src="../../img/iconos/naranja/workers-ai.svg" width="24" height="24" alt="Workers AI" title="Workers AI">
+
 > **En una frase:** Un asistente de IA que recuerda cada conversación y puede hacer tareas, con una instancia de agente por usuario.
 
 ![Diagrama de la arquitectura 04: Agente de IA con Agents SDK. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

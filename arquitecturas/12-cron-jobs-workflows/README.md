@@ -2,6 +2,8 @@
 
 # 12. Tareas programadas y trabajos largos
 
+<img src="../../img/iconos/naranja/g-clock.svg" width="24" height="24" alt="Cron Triggers" title="Cron Triggers"> <img src="../../img/iconos/naranja/workflows.svg" width="24" height="24" alt="Workflows" title="Workflows"> <img src="../../img/iconos/naranja/queues.svg" width="24" height="24" alt="Queues" title="Queues">
+
 > **En una frase:** Ejecutar trabajo a una hora fija o que dura minutos, horas o días (informes, sincronizaciones, cobros, recordatorios) sin servidores de colas ni máquinas encendidas.
 
 ![Diagrama de la arquitectura 12: Tareas programadas y trabajos largos. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

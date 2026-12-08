@@ -2,6 +2,8 @@
 
 # 10. Tienda online headless
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/kv.svg" width="24" height="24" alt="KV" title="KV"> <img src="../../img/iconos/naranja/d1.svg" width="24" height="24" alt="D1" title="D1"> <img src="../../img/iconos/naranja/workflows.svg" width="24" height="24" alt="Workflows" title="Workflows">
+
 > **En una frase:** El escaparate y la API de la tienda en Workers, el catálogo cerca del usuario y los pedidos procesados paso a paso sin perder ninguno, con el motor de comercio y la pasarela de pago que elijas.
 
 ![Diagrama de la arquitectura 10: Tienda online headless. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

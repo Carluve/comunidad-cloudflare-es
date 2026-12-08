@@ -2,6 +2,8 @@
 
 # 05. Subida de ficheros con R2 y Queues
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/r2.svg" width="24" height="24" alt="R2" title="R2"> <img src="../../img/iconos/naranja/queues.svg" width="24" height="24" alt="Queues" title="Queues"> <img src="../../img/iconos/naranja/d1.svg" width="24" height="24" alt="D1" title="D1">
+
 > **En una frase:** Los usuarios suben ficheros directamente a R2 y una cola los procesa después, sin bloquear a nadie.
 
 ![Diagrama de la arquitectura 05: Subida de ficheros con R2 y Queues. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

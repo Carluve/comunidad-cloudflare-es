@@ -2,6 +2,8 @@
 
 # 15. Plataforma programable con Workers for Platforms
 
+<img src="../../img/iconos/naranja/cloudflare-for-platforms.svg" width="24" height="24" alt="Cloudflare for Platforms" title="Cloudflare for Platforms"> <img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers">
+
 > **En una frase:** Dejar que tus clientes (o sus agentes de IA) suban su propio código y lo ejecuten en tu plataforma, aislado, con límites por cliente y sin que tengas que gestionar servidores.
 
 ![Diagrama de la arquitectura 15: Plataforma programable con Workers for Platforms. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

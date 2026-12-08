@@ -2,6 +2,8 @@
 
 # 14. Dominios de cliente con Cloudflare for SaaS
 
+<img src="../../img/iconos/naranja/cloudflare-for-platforms.svg" width="24" height="24" alt="Cloudflare for Platforms" title="Cloudflare for Platforms"> <img src="../../img/iconos/naranja/ssl.svg" width="24" height="24" alt="SSL/TLS" title="SSL/TLS"> <img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers">
+
 > **En una frase:** Que cada cliente de tu SaaS use su propio dominio (`tienda.cliente.com`) con HTTPS automático y tus protecciones, sin que tengas que gestionar certificados a mano.
 
 ![Diagrama de la arquitectura 14: Dominios de cliente con Cloudflare for SaaS. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

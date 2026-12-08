@@ -2,6 +2,8 @@
 
 # 03. Chat y colaboración en tiempo real con Durable Objects
 
+<img src="../../img/iconos/naranja/durable-objects.svg" width="24" height="24" alt="Durable Objects" title="Durable Objects"> <img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers">
+
 > **En una frase:** Una sala donde varias personas comparten estado en tiempo real (chat, pizarra, juego). Cada sala es un Durable Object con su propia base de datos.
 
 ![Diagrama de la arquitectura 03: Chat y colaboración en tiempo real con Durable Objects. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

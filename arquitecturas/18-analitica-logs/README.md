@@ -2,6 +2,8 @@
 
 # 18. Analítica de eventos y logs
 
+<img src="../../img/iconos/naranja/pipelines.svg" width="24" height="24" alt="Pipelines" title="Pipelines"> <img src="../../img/iconos/naranja/r2-data-catalog.svg" width="24" height="24" alt="R2 Data Catalog" title="R2 Data Catalog"> <img src="../../img/iconos/naranja/r2-sql.svg" width="24" height="24" alt="R2 SQL" title="R2 SQL">
+
 > **En una frase:** Recoger eventos de producto, métricas y logs a cualquier volumen, guardarlos en R2 en formato abierto (Iceberg) y consultarlos con SQL, sin un almacén de datos que mantener.
 
 ![Diagrama de la arquitectura 18: Analítica de eventos y logs. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

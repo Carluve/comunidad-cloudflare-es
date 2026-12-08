@@ -2,6 +2,8 @@
 
 # 22. Gateway de API con service bindings
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/d1.svg" width="24" height="24" alt="D1" title="D1">
+
 > **En una frase:** Un único Worker público hace de puerta de entrada de la API y llama a los demás Workers por service binding (RPC); los Workers internos no tienen ruta ni `workers.dev`, así que desde Internet no se puede llegar a ellos.
 
 ![Diagrama de la arquitectura 22: gateway de API con service bindings. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

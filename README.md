@@ -12,21 +12,21 @@ Para **developers** que empiezan con Workers o ya tienen algo en producción, pa
 
 ## Índice
 
-| | Sección | Qué encontrarás |
-| --- | --- | --- |
-| <img src="img/iconos/naranja/workers.svg" width="22" height="22" alt=""> | [Arquitecturas de referencia](arquitecturas/README.md) | 22 casos de uso con diagrama, funcionamiento, escala, decisiones, seguridad y precio de MVP a escala |
-| <img src="img/iconos/naranja/cache.svg" width="22" height="22" alt=""> | [Web y contenidos](arquitecturas/README.md#web-y-contenidos) | Web estática, EmDash, WordPress con APO, tienda headless, [landing pages y CMS](guias/landing-y-cms.md) |
-| <img src="img/iconos/naranja/api-shield.svg" width="22" height="22" alt=""> | [APIs y backend](arquitecturas/README.md#apis-y-backend) | API con D1, API pública, webhooks, cron, [gateway con service bindings](arquitecturas/22-gateway-api-service-bindings/) |
-| <img src="img/iconos/naranja/cloudflare-for-platforms.svg" width="22" height="22" alt=""> | [SaaS](arquitecturas/README.md#saas) | Multiinquilino, dominios de cliente, Workers for Platforms, app móvil |
-| <img src="img/iconos/naranja/r2.svg" width="22" height="22" alt=""> | [Datos y almacenamiento](arquitecturas/README.md#datos-y-almacenamiento) | Subidas, imágenes y vídeo, analítica; [cómo elegir base de datos](guias/elegir-almacenamiento-y-base-de-datos.md) |
-| <img src="img/iconos/naranja/durable-objects.svg" width="22" height="22" alt=""> | [Tiempo real](arquitecturas/README.md#tiempo-real) | Chat y colaboración con Durable Objects |
-| <img src="img/iconos/naranja/workers-ai.svg" width="22" height="22" alt=""> | [IA](arquitecturas/README.md#ia) | RAG, agentes, AI Gateway; [cómo elegir modelos](guias/elegir-modelos-de-ia.md) |
-| <img src="img/iconos/naranja/access.svg" width="22" height="22" alt=""> | [Seguridad y acceso](arquitecturas/README.md#seguridad-y-acceso) | Panel interno con Access, application security completa, [Access y Tunnel paso a paso](guias/access-y-tunnel-paso-a-paso.md) |
-| <img src="img/iconos/naranja/containers.svg" width="22" height="22" alt=""> | [Containers y Kubernetes](guias/containers-y-kubernetes.md) | Cuándo usar Containers frente a Workers y cómo conectar un clúster existente |
-| <img src="img/iconos/naranja/g-code-xml.svg" width="22" height="22" alt=""> | [Frameworks](guias/frameworks.md) | Astro, Next.js, React Router, Hono, Agents SDK, Workflows… |
-| <img src="img/iconos/naranja/g-server.svg" width="22" height="22" alt=""> | [Guías de migración](guias/migraciones/) | Pages, otro hosting, buckets, bases de datos, CDN y WAF, VPN |
-| <img src="img/iconos/naranja/security.svg" width="22" height="22" alt=""> | [Landing zone](landing-zone/) | Cuentas, permisos, auditoría, Zero Trust y [Terraform mínimo](guias/terraform-minimo.md) |
-| <img src="img/iconos/naranja/g-users.svg" width="22" height="22" alt=""> | [Empezar con Cloudflare](guias/empezar.md) | Lo que hay que saber el primer día: workers.dev, dominios, cuentas, roles, túneles |
+| Sección | Qué encontrarás |
+| --- | --- |
+| <img src="img/iconos/naranja/workers.svg" width="24" height="24" alt="" align="absmiddle"> [Arquitecturas de referencia](arquitecturas/README.md) | 22 casos de uso con diagrama, funcionamiento, escala, decisiones, seguridad y precio de MVP a escala |
+| <img src="img/iconos/naranja/cache.svg" width="24" height="24" alt="" align="absmiddle"> [Web y contenidos](arquitecturas/README.md#web-y-contenidos) | Web estática, EmDash, WordPress con APO, tienda headless, [landing pages y CMS](guias/landing-y-cms.md) |
+| <img src="img/iconos/naranja/api-shield.svg" width="24" height="24" alt="" align="absmiddle"> [APIs y backend](arquitecturas/README.md#apis-y-backend) | API con D1, API pública, webhooks, cron, [gateway con service bindings](arquitecturas/22-gateway-api-service-bindings/) |
+| <img src="img/iconos/naranja/cloudflare-for-platforms.svg" width="24" height="24" alt="" align="absmiddle"> [SaaS](arquitecturas/README.md#saas) | Multiinquilino, dominios de cliente, Workers for Platforms, app móvil |
+| <img src="img/iconos/naranja/r2.svg" width="24" height="24" alt="" align="absmiddle"> [Datos y almacenamiento](arquitecturas/README.md#datos-y-almacenamiento) | Subidas, imágenes y vídeo, analítica; [cómo elegir base de datos](guias/elegir-almacenamiento-y-base-de-datos.md) |
+| <img src="img/iconos/naranja/durable-objects.svg" width="24" height="24" alt="" align="absmiddle"> [Tiempo real](arquitecturas/README.md#tiempo-real) | Chat y colaboración con Durable Objects |
+| <img src="img/iconos/naranja/workers-ai.svg" width="24" height="24" alt="" align="absmiddle"> [IA](arquitecturas/README.md#ia) | RAG, agentes, AI Gateway; [cómo elegir modelos](guias/elegir-modelos-de-ia.md) |
+| <img src="img/iconos/naranja/access.svg" width="24" height="24" alt="" align="absmiddle"> [Seguridad y acceso](arquitecturas/README.md#seguridad-y-acceso) | Panel interno con Access, application security completa, [Access y Tunnel paso a paso](guias/access-y-tunnel-paso-a-paso.md) |
+| <img src="img/iconos/naranja/containers.svg" width="24" height="24" alt="" align="absmiddle"> [Containers y Kubernetes](guias/containers-y-kubernetes.md) | Cuándo usar Containers frente a Workers y cómo conectar un clúster existente |
+| <img src="img/iconos/naranja/g-code-xml.svg" width="24" height="24" alt="" align="absmiddle"> [Frameworks](guias/frameworks.md) | Astro, Next.js, React Router, Hono, Agents SDK, Workflows… |
+| <img src="img/iconos/naranja/g-server.svg" width="24" height="24" alt="" align="absmiddle"> [Guías de migración](guias/migraciones/) | Pages, otro hosting, buckets, bases de datos, CDN y WAF, VPN |
+| <img src="img/iconos/naranja/security.svg" width="24" height="24" alt="" align="absmiddle"> [Landing zone](landing-zone/) | Cuentas, permisos, auditoría, Zero Trust y [Terraform mínimo](guias/terraform-minimo.md) |
+| <img src="img/iconos/naranja/g-users.svg" width="24" height="24" alt="" align="absmiddle"> [Empezar con Cloudflare](guias/empezar.md) | Lo que hay que saber el primer día: workers.dev, dominios, cuentas, roles, túneles |
 
 Iconos de producto © Cloudflare, Inc., de [cloudflare/cloudflare-docs](https://github.com/cloudflare/cloudflare-docs), CC BY 4.0 · iconos genéricos de [Lucide](https://lucide.dev) (ISC). Qué es cada producto: [fichas de servicio](guias/servicios.md).
 

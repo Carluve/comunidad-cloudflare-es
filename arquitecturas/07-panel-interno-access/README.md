@@ -2,6 +2,8 @@
 
 # 07. Panel interno detrás de Access, con service tokens
 
+<img src="../../img/iconos/naranja/access.svg" width="24" height="24" alt="Access" title="Access"> <img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/d1.svg" width="24" height="24" alt="D1" title="D1">
+
 > **En una frase:** Un panel interno al que solo entran tu equipo (con su usuario de empresa) y las máquinas que autorices, sin VPN.
 
 ![Diagrama de la arquitectura 07: Panel interno detrás de Access, con service tokens. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

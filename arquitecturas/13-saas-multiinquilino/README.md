@@ -2,6 +2,8 @@
 
 # 13. SaaS multiinquilino
 
+<img src="../../img/iconos/naranja/workers.svg" width="24" height="24" alt="Workers" title="Workers"> <img src="../../img/iconos/naranja/d1.svg" width="24" height="24" alt="D1" title="D1"> <img src="../../img/iconos/naranja/durable-objects.svg" width="24" height="24" alt="Durable Objects" title="Durable Objects"> <img src="../../img/iconos/naranja/r2.svg" width="24" height="24" alt="R2" title="R2">
+
 > **En una frase:** Un producto SaaS con muchos clientes, cada uno con sus datos aislados, sobre una sola aplicación en Workers: una base D1 por cliente, un Durable Object por cliente para cuotas y tiempo real, y R2 para ficheros.
 
 ![Diagrama de la arquitectura 13: SaaS multiinquilino. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

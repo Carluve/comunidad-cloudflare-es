@@ -2,6 +2,8 @@
 
 # 21. Application security completa
 
+<img src="../../img/iconos/naranja/ddos-protection.svg" width="24" height="24" alt="DDoS Protection" title="DDoS Protection"> <img src="../../img/iconos/naranja/waf.svg" width="24" height="24" alt="WAF" title="WAF"> <img src="../../img/iconos/naranja/bots.svg" width="24" height="24" alt="Bots" title="Bots"> <img src="../../img/iconos/naranja/api-shield.svg" width="24" height="24" alt="API Shield" title="API Shield">
+
 > **En una frase:** Todas las capas de protección de una aplicación web o API en orden, desde el DDoS hasta los scripts que carga el navegador, y qué activar en cada plan sin tocar tu código.
 
 ![Diagrama de la arquitectura 21: Application security completa. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)

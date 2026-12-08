@@ -2,6 +2,8 @@
 
 # 17. Imágenes y vídeo
 
+<img src="../../img/iconos/naranja/r2.svg" width="24" height="24" alt="R2" title="R2"> <img src="../../img/iconos/naranja/images.svg" width="24" height="24" alt="Images" title="Images"> <img src="../../img/iconos/naranja/stream.svg" width="24" height="24" alt="Stream" title="Stream">
+
 > **En una frase:** Guardar los originales una vez y servir cada imagen al tamaño y formato justos para cada pantalla, y el vídeo con streaming adaptativo, sin pagar por la salida de datos.
 
 ![Diagrama de la arquitectura 17: Imágenes y vídeo. Los números siguen el flujo descrito debajo del dibujo.](diagrama.svg)
